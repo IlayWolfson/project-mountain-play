@@ -1,0 +1,16 @@
+The files in public/sounds were cut, layered and tuned from recordings that their authors gave
+away under Creative Commons Zero 1.0 (public domain, no credit needed, may be shared in any form):
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The credit is given all the same:
+
+- Interface Sounds and Sci-fi Sounds, by Kenney (www.kenney.nl)
+  https://kenney.nl/assets/interface-sounds
+  https://kenney.nl/assets/sci-fi-sounds
+- 80 CC0 RPG SFX, by rubberduck (the licence stands on the page of the pack)
+  https://opengameart.org/content/80-cc0-rpg-sfx
+- Single recordings from BigSoundBank, by Joseph SARDIN (https://bigsoundbank.com/licenses.html):
+  the numbers that tools/sounds/prepare.py names are their numbers there.
+
+Which recording went into which sound is written in tools/sounds/prepare.py.
+All other sounds of the game are made by its own code (src/sound).
